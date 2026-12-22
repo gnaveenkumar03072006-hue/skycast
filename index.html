@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkyCast | Weather Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><a class="logo" href="#">☁ sky<span>cast</span></a><span class="live"><i></i> LIVE WEATHER</span></header>
+<section class="hero">
+<p class="eyebrow">A LITTLE CLARITY FOR YOUR DAY</p><h1>Find your <em>blue sky.</em></h1>
+<p class="sub">Search any city to see its current weather and the days ahead.</p>
+<form id="searchForm"><span>⌕</span><input id="cityInput" placeholder="Search a city, e.g. Chennai" required aria-label="City name"><button id="searchBtn">Search →</button></form>
+<p id="status" class="status" role="status">Try searching for a city anywhere in the world.</p>
+<div class="quick">POPULAR: <button data-city="Chennai">Chennai</button><button data-city="London">London</button><button data-city="Tokyo">Tokyo</button><button data-city="New York">New York</button></div>
+</section>
+<section id="weather" hidden>
+<div class="grid">
+<article class="current">
+<div class="top"><div><small>CURRENT WEATHER</small><h2 id="place">—</h2><p id="date">—</p></div><b id="icon" class="bigicon">☀️</b></div>
+<div class="temp-row"><div class="temp"><span id="temp">--</span><sup>°C</sup></div><div class="condition"><b id="condition">Loading…</b><span>Feels like <strong id="feels">--</strong>°C</span></div></div>
+<div class="highlow"><div><small>HIGH</small><b id="high">--°</b></div><div><small>LOW</small><b id="low">--°</b></div><div><small>UV INDEX</small><b id="uv">--</b></div></div>
+</article>
+<div class="details">
+<article><span>💧</span><small>HUMIDITY</small><b><i id="humidity">--</i>%</b><p>Moisture in the air</p></article>
+<article><span>💨</span><small>WIND SPEED</small><b><i id="wind">--</i> km/h</b><p>Current wind conditions</p></article>
+<article><span>🌧️</span><small>PRECIPITATION</small><b><i id="rain">--</i> mm</b><p>Current precipitation</p></article>
+<article><span>🌅</span><small>SUNRISE</small><b id="sunrise">--:--</b><p>Sunset · <i id="sunset">--:--</i></p></article>
+</div>
+</div>
+<section class="forecast"><div class="forecast-head"><div><small>PLAN AHEAD</small><h2>5-day forecast</h2></div><p>A calmer look at what's coming</p></div><div id="days" class="days"></div></section>
+<p class="source">Weather data provided by Open-Meteo.</p>
+</section>
+<footer>Made for slower mornings and brighter days <span>✦</span></footer>
+</main><script src="script.js"></script>
+</body></html>
